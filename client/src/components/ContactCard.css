@@ -1,0 +1,115 @@
+.contact-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 15px;
+  background: #f9f9f9;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.contact-card:hover {
+  background: #f0f0f0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-color: #ddd;
+}
+
+.contact-info {
+  flex: 1;
+}
+
+.contact-name {
+  margin: 0 0 10px 0;
+  color: #333;
+  font-size: 1.1rem;
+}
+
+.contact-detail {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.contact-detail .label {
+  font-weight: 600;
+  min-width: 80px;
+}
+
+.contact-detail a {
+  color: #667eea;
+  text-decoration: none;
+  word-break: break-word;
+}
+
+.contact-detail a:hover {
+  text-decoration: underline;
+}
+
+.contact-detail span {
+  word-break: break-word;
+}
+
+.contact-meta {
+  font-size: 0.85rem;
+  color: #999;
+  margin-top: 8px;
+}
+
+.contact-actions {
+  display: flex;
+  gap: 10px;
+  margin-left: 15px;
+  flex-shrink: 0;
+}
+
+.btn-edit,
+.btn-delete {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.btn-edit {
+  background-color: #667eea;
+  color: white;
+}
+
+.btn-edit:hover {
+  background-color: #5568d3;
+  transform: translateY(-2px);
+}
+
+.btn-delete {
+  background-color: #ff6b6b;
+  color: white;
+}
+
+.btn-delete:hover {
+  background-color: #ff5252;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+  .contact-card {
+    flex-direction: column;
+  }
+
+  .contact-actions {
+    margin-left: 0;
+    margin-top: 10px;
+    width: 100%;
+  }
+
+  .btn-edit,
+  .btn-delete {
+    flex: 1;
+  }
+}
